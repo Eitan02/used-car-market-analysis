@@ -1,0 +1,595 @@
+{
+  "archive_sha256": "0604e08b070a77f4539d087b9f509f9668e884de727ff649a9c22217b6940d1c",
+  "rtol": 1e-09,
+  "atol": 1e-08,
+  "timing_columns_excluded": [
+    "fit_seconds"
+  ],
+  "bayesian_nested_timing_keys_excluded": [
+    "posterior_solve_seconds",
+    "shared_statistics_seconds"
+  ],
+  "exact_checks": [
+    {
+      "file": "artifacts/results/splits.csv",
+      "passed": true
+    },
+    {
+      "file": "data/raw/audi.csv",
+      "passed": true
+    },
+    {
+      "file": "data/raw/bmw.csv",
+      "passed": true
+    },
+    {
+      "file": "data/raw/cclass.csv",
+      "passed": true
+    },
+    {
+      "file": "data/raw/focus.csv",
+      "passed": true
+    },
+    {
+      "file": "data/raw/ford.csv",
+      "passed": true
+    },
+    {
+      "file": "data/raw/hyundi.csv",
+      "passed": true
+    },
+    {
+      "file": "data/raw/merc.csv",
+      "passed": true
+    },
+    {
+      "file": "data/raw/skoda.csv",
+      "passed": true
+    },
+    {
+      "file": "data/raw/toyota.csv",
+      "passed": true
+    },
+    {
+      "file": "data/raw/unclean cclass.csv",
+      "passed": true
+    },
+    {
+      "file": "data/raw/unclean focus.csv",
+      "passed": true
+    },
+    {
+      "file": "data/raw/vauxhall.csv",
+      "passed": true
+    },
+    {
+      "file": "data/raw/vw.csv",
+      "passed": true
+    }
+  ],
+  "csv_checks": [
+    {
+      "file": "artifacts/results/ablation_results.csv",
+      "rows": 20,
+      "columns": 11,
+      "excluded_columns": [
+        "fit_seconds"
+      ],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/alternative_audit.csv",
+      "rows": 4,
+      "columns": 15,
+      "excluded_columns": [],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/baseline_lookup.csv",
+      "rows": 194,
+      "columns": 5,
+      "excluded_columns": [],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/cluster_profiles.csv",
+      "rows": 9,
+      "columns": 20,
+      "excluded_columns": [],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/cluster_selection.csv",
+      "rows": 5,
+      "columns": 11,
+      "excluded_columns": [
+        "fit_seconds"
+      ],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/cluster_validation_sample.csv",
+      "rows": 5000,
+      "columns": 1,
+      "excluded_columns": [],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/coefficient_paths.csv",
+      "rows": 1944,
+      "columns": 7,
+      "excluded_columns": [],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/coefficients.csv",
+      "rows": 1299,
+      "columns": 7,
+      "excluded_columns": [],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/correlation_matrices.csv",
+      "rows": 72,
+      "columns": 7,
+      "excluded_columns": [],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/correlation_subgroups.csv",
+      "rows": 560,
+      "columns": 17,
+      "excluded_columns": [],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/correlations.csv",
+      "rows": 4,
+      "columns": 17,
+      "excluded_columns": [],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/data_audit.csv",
+      "rows": 851,
+      "columns": 8,
+      "excluded_columns": [],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/descriptive_statistics.csv",
+      "rows": 6,
+      "columns": 15,
+      "excluded_columns": [],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/field_definitions.csv",
+      "rows": 13,
+      "columns": 5,
+      "excluded_columns": [],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/forest_permutation_importance.csv",
+      "rows": 9,
+      "columns": 6,
+      "excluded_columns": [],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/forest_permutation_repeats.csv",
+      "rows": 27,
+      "columns": 7,
+      "excluded_columns": [],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/gamma_density.csv",
+      "rows": 1,
+      "columns": 5,
+      "excluded_columns": [],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/group_comparisons.csv",
+      "rows": 4,
+      "columns": 41,
+      "excluded_columns": [],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/interval_coverage.csv",
+      "rows": 164,
+      "columns": 11,
+      "excluded_columns": [],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/largest_errors.csv",
+      "rows": 10,
+      "columns": 31,
+      "excluded_columns": [],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/latent_projections.csv",
+      "rows": 97711,
+      "columns": 6,
+      "excluded_columns": [],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/learning_curve_summary.csv",
+      "rows": 4,
+      "columns": 28,
+      "excluded_columns": [],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/learning_curves.csv",
+      "rows": 10,
+      "columns": 18,
+      "excluded_columns": [],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/metrics.csv",
+      "rows": 10,
+      "columns": 12,
+      "excluded_columns": [
+        "fit_seconds"
+      ],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/mlp_width_summary.csv",
+      "rows": 4,
+      "columns": 9,
+      "excluded_columns": [],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/model_reload_checks.csv",
+      "rows": 10,
+      "columns": 5,
+      "excluded_columns": [],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/pca_loadings.csv",
+      "rows": 5,
+      "columns": 6,
+      "excluded_columns": [],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/pca_variance.csv",
+      "rows": 5,
+      "columns": 4,
+      "excluded_columns": [],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/polynomial_comparison.csv",
+      "rows": 2,
+      "columns": 6,
+      "excluded_columns": [],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/polynomial_profiles.csv",
+      "rows": 43,
+      "columns": 7,
+      "excluded_columns": [],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/predictions.csv",
+      "rows": 390930,
+      "columns": 23,
+      "excluded_columns": [],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/price_bin_comparison.csv",
+      "rows": 10,
+      "columns": 9,
+      "excluded_columns": [],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/price_bin_counts.csv",
+      "rows": 20,
+      "columns": 6,
+      "excluded_columns": [],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/price_bin_manufacturer_composition.csv",
+      "rows": 180,
+      "columns": 11,
+      "excluded_columns": [],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/price_group_summary.csv",
+      "rows": 18,
+      "columns": 10,
+      "excluded_columns": [],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/resampling_results.csv",
+      "rows": 16000,
+      "columns": 5,
+      "excluded_columns": [],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/residual_groups.csv",
+      "rows": 52,
+      "columns": 10,
+      "excluded_columns": [],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/shallow_tree_path.csv",
+      "rows": 3,
+      "columns": 8,
+      "excluded_columns": [],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/split_counts.csv",
+      "rows": 30,
+      "columns": 9,
+      "excluded_columns": [],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/strata.csv",
+      "rows": 7371,
+      "columns": 12,
+      "excluded_columns": [],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/test_replay_checks.csv",
+      "rows": 10,
+      "columns": 5,
+      "excluded_columns": [],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/total_variation.csv",
+      "rows": 1,
+      "columns": 6,
+      "excluded_columns": [],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/validation_metrics.csv",
+      "rows": 10,
+      "columns": 9,
+      "excluded_columns": [
+        "fit_seconds"
+      ],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/validation_predictions.csv",
+      "rows": 195450,
+      "columns": 21,
+      "excluded_columns": [],
+      "differences": []
+    },
+    {
+      "file": "artifacts/results/validation_results.csv",
+      "rows": 45,
+      "columns": 28,
+      "excluded_columns": [
+        "fit_seconds"
+      ],
+      "differences": [],
+      "nested_timing_differences": [
+        {
+          "candidate_id": "bayesian_00",
+          "key": "posterior_solve_seconds",
+          "original_seconds": 0.002993099857121706,
+          "regenerated_seconds": 0.0032895999029278755
+        },
+        {
+          "candidate_id": "bayesian_00",
+          "key": "shared_statistics_seconds",
+          "original_seconds": 0.12199509982019663,
+          "regenerated_seconds": 0.08859819988720119
+        },
+        {
+          "candidate_id": "bayesian_01",
+          "key": "posterior_solve_seconds",
+          "original_seconds": 0.002314700046554208,
+          "regenerated_seconds": 0.0021814999636262655
+        },
+        {
+          "candidate_id": "bayesian_01",
+          "key": "shared_statistics_seconds",
+          "original_seconds": 0.12199509982019663,
+          "regenerated_seconds": 0.08859819988720119
+        },
+        {
+          "candidate_id": "bayesian_02",
+          "key": "posterior_solve_seconds",
+          "original_seconds": 0.0031556999310851097,
+          "regenerated_seconds": 0.0021428000181913376
+        },
+        {
+          "candidate_id": "bayesian_02",
+          "key": "shared_statistics_seconds",
+          "original_seconds": 0.12199509982019663,
+          "regenerated_seconds": 0.08859819988720119
+        },
+        {
+          "candidate_id": "bayesian_03",
+          "key": "posterior_solve_seconds",
+          "original_seconds": 0.00167859997600317,
+          "regenerated_seconds": 0.0017736000008881092
+        },
+        {
+          "candidate_id": "bayesian_03",
+          "key": "shared_statistics_seconds",
+          "original_seconds": 0.12199509982019663,
+          "regenerated_seconds": 0.08859819988720119
+        },
+        {
+          "candidate_id": "bayesian_04",
+          "key": "posterior_solve_seconds",
+          "original_seconds": 0.0016950999852269888,
+          "regenerated_seconds": 0.0023328999523073435
+        },
+        {
+          "candidate_id": "bayesian_04",
+          "key": "shared_statistics_seconds",
+          "original_seconds": 0.12199509982019663,
+          "regenerated_seconds": 0.08859819988720119
+        },
+        {
+          "candidate_id": "bayesian_05",
+          "key": "posterior_solve_seconds",
+          "original_seconds": 0.002462600124999881,
+          "regenerated_seconds": 0.0022199000231921673
+        },
+        {
+          "candidate_id": "bayesian_05",
+          "key": "shared_statistics_seconds",
+          "original_seconds": 0.12199509982019663,
+          "regenerated_seconds": 0.08859819988720119
+        },
+        {
+          "candidate_id": "bayesian_06",
+          "key": "posterior_solve_seconds",
+          "original_seconds": 0.003058900125324726,
+          "regenerated_seconds": 0.0021106000058352947
+        },
+        {
+          "candidate_id": "bayesian_06",
+          "key": "shared_statistics_seconds",
+          "original_seconds": 0.12199509982019663,
+          "regenerated_seconds": 0.08859819988720119
+        },
+        {
+          "candidate_id": "bayesian_07",
+          "key": "posterior_solve_seconds",
+          "original_seconds": 0.003064099932089448,
+          "regenerated_seconds": 0.0015788001473993063
+        },
+        {
+          "candidate_id": "bayesian_07",
+          "key": "shared_statistics_seconds",
+          "original_seconds": 0.12199509982019663,
+          "regenerated_seconds": 0.08859819988720119
+        },
+        {
+          "candidate_id": "bayesian_08",
+          "key": "posterior_solve_seconds",
+          "original_seconds": 0.001567699946463108,
+          "regenerated_seconds": 0.002038000151515007
+        },
+        {
+          "candidate_id": "bayesian_08",
+          "key": "shared_statistics_seconds",
+          "original_seconds": 0.12199509982019663,
+          "regenerated_seconds": 0.08859819988720119
+        }
+      ]
+    },
+    {
+      "file": "artifacts/results/vif.csv",
+      "rows": 5,
+      "columns": 6,
+      "excluded_columns": [],
+      "differences": []
+    }
+  ],
+  "other_members_not_content_compared": [
+    "artifacts/bayesian_worked_example.json",
+    "artifacts/config.json",
+    "artifacts/descriptive_config.json",
+    "artifacts/evaluation_manifest.json",
+    "artifacts/feature_config.json",
+    "artifacts/latent_config.json",
+    "artifacts/model_experiments.json",
+    "artifacts/model_freeze.json",
+    "artifacts/models/latent_structure.joblib",
+    "artifacts/models/model_baseline.joblib",
+    "artifacts/models/model_bayesian.joblib",
+    "artifacts/models/model_gamma.joblib",
+    "artifacts/models/model_lasso.joblib",
+    "artifacts/models/model_mlp.joblib",
+    "artifacts/models/model_ols.joblib",
+    "artifacts/models/model_polynomial.joblib",
+    "artifacts/models/model_random_forest.joblib",
+    "artifacts/models/model_ridge.joblib",
+    "artifacts/models/model_tree.joblib",
+    "artifacts/models/polynomial_preprocessor.joblib",
+    "artifacts/models/preprocessor.joblib",
+    "artifacts/models/shallow_tree.joblib",
+    "artifacts/pipeline_manifest.json",
+    "artifacts/plots/actual_vs_predicted_baseline.png",
+    "artifacts/plots/actual_vs_predicted_bayesian.png",
+    "artifacts/plots/actual_vs_predicted_gamma.png",
+    "artifacts/plots/actual_vs_predicted_lasso.png",
+    "artifacts/plots/actual_vs_predicted_mlp.png",
+    "artifacts/plots/actual_vs_predicted_ols.png",
+    "artifacts/plots/actual_vs_predicted_polynomial.png",
+    "artifacts/plots/actual_vs_predicted_random_forest.png",
+    "artifacts/plots/actual_vs_predicted_ridge.png",
+    "artifacts/plots/actual_vs_predicted_tree.png",
+    "artifacts/plots/cluster_prices_test.png",
+    "artifacts/plots/cluster_prices_train.png",
+    "artifacts/plots/cluster_prices_validation.png",
+    "artifacts/plots/cluster_selection.png",
+    "artifacts/plots/forest_permutation_importance.png",
+    "artifacts/plots/group_effects_test.png",
+    "artifacts/plots/group_effects_train.png",
+    "artifacts/plots/lasso_coefficient_paths.png",
+    "artifacts/plots/lasso_penalty.png",
+    "artifacts/plots/mlp_widths.png",
+    "artifacts/plots/pca_loadings.png",
+    "artifacts/plots/pca_projection_test.png",
+    "artifacts/plots/pca_projection_train.png",
+    "artifacts/plots/pca_projection_validation.png",
+    "artifacts/plots/pca_scree.png",
+    "artifacts/plots/pearson_correlations.png",
+    "artifacts/plots/polynomial_profiles.png",
+    "artifacts/plots/price_by_fuelType.png",
+    "artifacts/plots/price_by_manufacturer.png",
+    "artifacts/plots/price_by_transmission.png",
+    "artifacts/plots/price_distribution_comparison.png",
+    "artifacts/plots/price_histogram.png",
+    "artifacts/plots/price_histogram_log.png",
+    "artifacts/plots/price_vs_mileage.png",
+    "artifacts/plots/price_vs_year.png",
+    "artifacts/plots/residual_by_fuelType.png",
+    "artifacts/plots/residual_by_manufacturer.png",
+    "artifacts/plots/residual_by_mileage_band.png",
+    "artifacts/plots/residual_by_transmission.png",
+    "artifacts/plots/residual_by_year_band.png",
+    "artifacts/plots/residual_vs_mileage.png",
+    "artifacts/plots/residual_vs_scored_mean.png",
+    "artifacts/plots/residual_vs_year.png",
+    "artifacts/plots/ridge_ablation.png",
+    "artifacts/plots/ridge_coefficient_paths.png",
+    "artifacts/plots/ridge_learning_curve.png",
+    "artifacts/plots/ridge_penalty.png",
+    "artifacts/plots/spearman_correlations.png",
+    "artifacts/split_config.json",
+    "artifacts/statistical_plan.json",
+    "data/processed/cleaning_rules.json",
+    "data/processed/excluded_listings.parquet",
+    "data/processed/listings.parquet",
+    "data/source_manifest.json"
+  ],
+  "unexpected_result_tables": [],
+  "status": "passed"
+}

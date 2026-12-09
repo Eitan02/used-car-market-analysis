@@ -1,0 +1,25 @@
+# Core scientific computing
+numpy==2.2.6
+pandas==2.2.3
+scipy==1.15.3
+
+# Machine learning and model persistence
+scikit-learn==1.7.2
+joblib==1.5.3
+threadpoolctl==3.6.0
+
+# Visualization
+matplotlib==3.10.8
+plotly==6.5.2
+
+# Web application
+streamlit==1.52.2
+
+# Data acquisition
+requests==2.34.2
+kagglehub==1.0.3
+
+# Automated testing
+pytest==8.4.2
+
+pyarrow==26.0.1

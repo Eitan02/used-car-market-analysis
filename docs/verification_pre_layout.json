@@ -1,0 +1,171 @@
+{
+  "status": "passed",
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "steps": [
+    {
+      "step": "Create fresh virtual environment",
+      "exit_code": 0,
+      "seconds": 10.392
+    },
+    {
+      "step": "Install pinned dependencies",
+      "exit_code": 0,
+      "seconds": 182.069
+    },
+    {
+      "step": "Check installed dependencies",
+      "exit_code": 0,
+      "seconds": 2.378
+    },
+    {
+      "step": "Clean disposable copy",
+      "exit_code": 0,
+      "seconds": 0.153
+    },
+    {
+      "step": "Regenerate from empty data and artifacts",
+      "exit_code": 0,
+      "seconds": 278.967
+    },
+    {
+      "step": "Execute all automated checks in fresh environment",
+      "exit_code": 0,
+      "seconds": 51.684
+    },
+    {
+      "step": "Verify repeat execution reuses artifacts",
+      "exit_code": 0,
+      "seconds": 3.707
+    }
+  ],
+  "original_artifacts_preserved": true,
+  "dependency_lock_sha256": "983315c1b42c9f6c02abc1813e711d648935b637d88a049d81885b46e4ab1ab1",
+  "cleanup_preservation_verified": true,
+  "regeneration_seconds": 262.2806793998461,
+  "same_split_file": true,
+  "model_comparison": [
+    {
+      "model": "baseline",
+      "same_candidate": true,
+      "same_default": true,
+      "same_n": true,
+      "metric_deltas": {
+        "mae": 0.0,
+        "rmse": 0.0,
+        "r2": 0.0
+      },
+      "within_tolerance": true
+    },
+    {
+      "model": "ols",
+      "same_candidate": true,
+      "same_default": true,
+      "same_n": true,
+      "metric_deltas": {
+        "mae": 0.0,
+        "rmse": 0.0,
+        "r2": 0.0
+      },
+      "within_tolerance": true
+    },
+    {
+      "model": "polynomial",
+      "same_candidate": true,
+      "same_default": true,
+      "same_n": true,
+      "metric_deltas": {
+        "mae": 0.0,
+        "rmse": 0.0,
+        "r2": 0.0
+      },
+      "within_tolerance": true
+    },
+    {
+      "model": "ridge",
+      "same_candidate": true,
+      "same_default": true,
+      "same_n": true,
+      "metric_deltas": {
+        "mae": 0.0,
+        "rmse": 0.0,
+        "r2": 0.0
+      },
+      "within_tolerance": true
+    },
+    {
+      "model": "lasso",
+      "same_candidate": true,
+      "same_default": true,
+      "same_n": true,
+      "metric_deltas": {
+        "mae": 0.0,
+        "rmse": 0.0,
+        "r2": 0.0
+      },
+      "within_tolerance": true
+    },
+    {
+      "model": "gamma",
+      "same_candidate": true,
+      "same_default": true,
+      "same_n": true,
+      "metric_deltas": {
+        "mae": 0.0,
+        "rmse": 0.0,
+        "r2": 0.0
+      },
+      "within_tolerance": true
+    },
+    {
+      "model": "bayesian",
+      "same_candidate": true,
+      "same_default": true,
+      "same_n": true,
+      "metric_deltas": {
+        "mae": 0.0,
+        "rmse": 0.0,
+        "r2": 0.0
+      },
+      "within_tolerance": true
+    },
+    {
+      "model": "tree",
+      "same_candidate": true,
+      "same_default": true,
+      "same_n": true,
+      "metric_deltas": {
+        "mae": 0.0,
+        "rmse": 0.0,
+        "r2": 0.0
+      },
+      "within_tolerance": true
+    },
+    {
+      "model": "random_forest",
+      "same_candidate": true,
+      "same_default": true,
+      "same_n": true,
+      "metric_deltas": {
+        "mae": 0.0,
+        "rmse": 0.0,
+        "r2": 0.0
+      },
+      "within_tolerance": true
+    },
+    {
+      "model": "mlp",
+      "same_candidate": true,
+      "same_default": true,
+      "same_n": true,
+      "metric_deltas": {
+        "mae": 0.0,
+        "rmse": 0.0,
+        "r2": 0.0
+      },
+      "within_tolerance": true
+    }
+  ],
+  "fresh_test_count": 78,
+  "repeat_preserved_artifacts": true
+}

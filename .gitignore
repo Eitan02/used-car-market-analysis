@@ -1,0 +1,50 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE configuration
+.idea/
+.vscode/
+
+# Generated datasets and artifacts
+/data/
+/artifacts/
+
+# Testing and coverage artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Tool caches
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Credentials and local secrets
+.env
+.env.*
+!.env.example
+kaggle.json
+.streamlit/secrets.toml
+
+# Temporary files and logs
+*.tmp
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+# Local verification evidence and distribution bundles
+/docs/evidence/
+/dist/
+
+# Internal project planning documents
+/docs/REQUIREMENTS_TRACKER.md
+/docs/recording_script.md
+/scripts/reorganize_project.py

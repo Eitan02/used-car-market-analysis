@@ -1,0 +1,7 @@
+# Preserve exact scientific source bytes used by the content-hash pipeline.
+*.py -text
+environment/requirements.txt -text
+environment/requirements-lock.txt -text
+
+*.pdf binary
+*.png binary
